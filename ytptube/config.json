@@ -11,7 +11,7 @@
     "media:rw"
   ],
   "version": "v2.8.5",
-  "name": "ytptube",
+  "name": "ytptube-no-ingress",
   "environment": {
     "PUID": "1000",
     "PGID": "1000",
